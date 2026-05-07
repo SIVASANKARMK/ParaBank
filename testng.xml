@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank Automation Suite" verbose="1" thread-count="1">
+    <listeners>
+        <listener class-name="com.parabank.listeners.TestListener"/>
+        <listener class-name="com.parabank.listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="End-to-End Banking Tests">
+        <classes>
+            <class name="com.parabank.tests.UserAuthenticationTest"/>
+            <class name="com.parabank.tests.AccountOverviewTest"/>
+            <class name="com.parabank.tests.FundTransferTest"/>
+            <class name="com.parabank.tests.TransactionHistoryTest"/>
+            <class name="com.parabank.tests.FormValidationTest"/>
+        </classes>
+    </test>
+</suite>
